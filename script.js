@@ -16,6 +16,30 @@ const calculation = document.getElementById("calculation");
 
 const resetButton = document.getElementById("reset");
 
+const yesBtn = document.getElementById("yesBtn");
+
+const split = document.getElementById("split");
+
+const tipParagraph = document.getElementById("tipParagraph");
+
+
+
+
+//Split bill feature
+function splitBill(){
+    
+    yesBtn.addEventListener("click", function(){
+        split.style.display = "inline";
+    });
+
+    split.addEventListener("input", function(){
+        tipParagraph.style.display = "block";
+    });
+
+};
+
+splitBill();
+
 
 // Calculates 10% tip
 function tenPercent(){
@@ -25,7 +49,7 @@ function tenPercent(){
     });
 }
 
-tenPercent()
+tenPercent();
 
 // Calculates 15% tip
 
@@ -37,7 +61,7 @@ function fifteenPercent(){
 
 }
 
-fifteenPercent()
+fifteenPercent();
 
 // Calculates 20% tip
 
@@ -48,7 +72,7 @@ function twentyPercent(){
     });
 }
 
-twentyPercent()
+twentyPercent();
 
 // To add custom tip
 customButton.addEventListener("click", function(){
